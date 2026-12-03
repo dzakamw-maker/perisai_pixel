@@ -1,0 +1,316 @@
+/* Perisai Pixel - Retro 16-bit RPG Quest Stylesheet
+   Melengkapi Tailwind CSS (CDN) + fallback tata letak dasar saat offline */
+
+:root {
+  --bg-cream: #FFF8E7;
+  --bg-grid: #EFE4C8;
+  --surface-ivory: #FFFDF7;
+  --surface-dark: #1E1B2E;
+  --brand-blue: #2563EB;
+  --brand-blue-dark: #1D4ED8;
+  --accent-gold: #F59E0B;
+  --accent-gold-light: #FDE68A;
+  --accent-crimson: #E11D48;
+  --accent-emerald: #10B981;
+  --accent-violet: #7C3AED;
+  --text-main: #1E1B2E;
+  --text-muted: #57534E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  background-image:
+    linear-gradient(to right, rgba(224, 211, 175, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 211, 175, 0.45) 1px, transparent 1px);
+  background-size: 24px 24px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', 'Courier New', monospace;
+  letter-spacing: 0.02em;
+}
+
+.font-arcade {
+  font-family: 'Press Start 2P', 'Silkscreen', 'Courier New', monospace;
+  line-height: 1.5;
+}
+
+/* Crisp Pixel SVG Rendering */
+.pixel-svg {
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* RPG Pixel Containers */
+.pixel-box {
+  background-color: var(--surface-ivory);
+  border: 4px solid var(--surface-dark);
+  box-shadow: 6px 6px 0 0 var(--surface-dark);
+  border-radius: 0;
+}
+
+.pixel-box-sm {
+  background-color: var(--surface-ivory);
+  border: 3px solid var(--surface-dark);
+  box-shadow: 4px 4px 0 0 var(--surface-dark);
+  border-radius: 0;
+}
+
+.pixel-box-dark {
+  background-color: var(--surface-dark);
+  color: var(--bg-cream);
+  border: 4px solid var(--surface-dark);
+  box-shadow: 6px 6px 0 0 var(--accent-gold);
+  border-radius: 0;
+}
+
+.pixel-rpg-dialog {
+  background-color: var(--surface-dark);
+  color: var(--bg-cream);
+  border: 4px solid var(--bg-cream);
+  outline: 4px solid var(--surface-dark);
+  box-shadow: 8px 8px 0 0 rgba(30, 27, 46, 0.9);
+}
+
+.pixel-box-gold {
+  background-color: #FEF3C7;
+  border: 4px solid var(--surface-dark);
+  box-shadow: 6px 6px 0 0 var(--surface-dark);
+}
+
+.pixel-box-emerald {
+  background-color: #ECFDF5;
+  border: 4px solid var(--surface-dark);
+  box-shadow: 6px 6px 0 0 var(--surface-dark);
+}
+
+.pixel-box-crimson {
+  background-color: #FFF1F2;
+  border: 4px solid var(--surface-dark);
+  box-shadow: 6px 6px 0 0 var(--surface-dark);
+}
+
+/* Tactile Arcade Buttons */
+.pixel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.15rem;
+  font-family: 'Silkscreen', 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.25;
+  border: 3px solid var(--surface-dark);
+  box-shadow: 4px 4px 0 0 var(--surface-dark);
+  border-radius: 0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 90ms steps(2), box-shadow 90ms steps(2), background-color 120ms ease;
+  user-select: none;
+}
+
+.pixel-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 0 var(--surface-dark);
+}
+
+.pixel-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 0 var(--surface-dark);
+}
+
+.pixel-btn-primary {
+  background-color: var(--accent-gold);
+  color: var(--surface-dark);
+}
+
+.pixel-btn-primary:hover {
+  background-color: #FBBF24;
+}
+
+.pixel-btn-blue {
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+}
+
+.pixel-btn-blue:hover {
+  background-color: var(--brand-blue-dark);
+}
+
+.pixel-btn-emerald {
+  background-color: var(--accent-emerald);
+  color: var(--surface-dark);
+}
+
+.pixel-btn-emerald:hover {
+  background-color: #34D399;
+}
+
+.pixel-btn-light {
+  background-color: var(--surface-ivory);
+  color: var(--surface-dark);
+}
+
+.pixel-btn-light:hover {
+  background-color: #FEF3C7;
+}
+
+.pixel-btn-dark {
+  background-color: var(--surface-dark);
+  color: var(--bg-cream);
+  border-color: var(--bg-cream);
+  box-shadow: 4px 4px 0 0 var(--accent-gold);
+}
+
+.pixel-btn-dark:hover {
+  background-color: #2E2947;
+  box-shadow: 5px 5px 0 0 var(--accent-gold);
+}
+
+/* Interactive Cards */
+.pixel-card-interactive {
+  transition: transform 120ms steps(2), box-shadow 120ms steps(2);
+  cursor: pointer;
+}
+
+.pixel-card-interactive:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 0 var(--surface-dark);
+}
+
+.pixel-card-interactive.is-active {
+  background-color: #FEF3C7;
+  box-shadow: 6px 6px 0 0 var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+/* Accessible Focus Ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+/* Pixel Inputs */
+.pixel-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  color: var(--text-main);
+  border: 3px solid var(--surface-dark);
+  padding: 0.65rem 0.85rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  border-radius: 0;
+}
+
+.pixel-input:focus {
+  outline: 3px solid var(--brand-blue);
+  outline-offset: 0;
+}
+
+/* Progress / HP Bar */
+.pixel-bar-track {
+  height: 18px;
+  background-color: #E7E5E4;
+  border: 3px solid var(--surface-dark);
+  overflow: hidden;
+  position: relative;
+}
+
+.pixel-bar-fill {
+  height: 100%;
+  transition: width 260ms steps(6), background-color 200ms ease;
+}
+
+/* Stepped Retro Animations */
+@keyframes pixelFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pixelBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.pixel-float {
+  animation: pixelFloat 1.6s steps(2, end) infinite;
+}
+
+.pixel-cursor {
+  display: inline-block;
+  width: 10px;
+  height: 1em;
+  background-color: var(--accent-gold);
+  vertical-align: text-bottom;
+  margin-left: 4px;
+  animation: pixelBlink 0.9s steps(2, start) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .pixel-float,
+  .pixel-cursor {
+    animation: none !important;
+  }
+  .pixel-btn,
+  .pixel-card-interactive,
+  .pixel-bar-fill {
+    transition: none !important;
+  }
+}
+
+/* Offline Tailwind Fallback Core Helpers */
+.pixel-container {
+  width: 100%;
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.pixel-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent-gold);
+  color: var(--surface-dark);
+  padding: 0.75rem 1rem;
+  font-family: 'Silkscreen', monospace;
+  font-weight: 700;
+  border: 3px solid var(--surface-dark);
+  z-index: 100;
+}
+
+.pixel-skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}

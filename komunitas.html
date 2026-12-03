@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Komunitas &amp; Medsos (Pledge Wall) — Perisai Pixel</title>
+  <meta name="description" content="Buat Kartu Janji Anti-Bullying di Pixel Pledge Wall dan ikuti kanal media sosial resmi Perisai Pixel di Instagram, TikTok, dan Threads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/pixel.css" />
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/pages.js"></script>
+</head>
+<body data-page="komunitas">
+  <a href="#main-content" class="pixel-skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="sticky top-0 z-40">
+    <noscript>
+      <div class="bg-[#1E1B2E] text-[#FFF8E7] p-4 font-pixel text-xs">
+        <a href="index.html">Beranda</a> | <a href="edukasi.html">Kenali Bullying</a> | <a href="aksi.html">Aksi &amp; Bantuan</a> | <a href="komunitas.html">Komunitas &amp; Medsos</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content" class="pixel-container py-8 sm:py-12 space-y-14">
+    <!-- Page Header -->
+    <section class="pixel-box-dark p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="space-y-2.5 max-w-2xl">
+        <span class="font-pixel text-xs font-bold px-2.5 py-1 bg-[#F59E0B] text-[#1E1B2E] inline-block">STAGE 04 · KOMUNITAS &amp; MEDSOS</span>
+        <h1 class="font-arcade text-xl sm:text-3xl text-[#FFF8E7]">PIXEL PLEDGE WALL &amp; HUB MEDSOS</h1>
+        <p class="text-sm sm:text-base text-[#E2E8F0]">
+          Ambil sikap nyata hari ini. Buat Kartu Janji Anti-Bullying dengan avatar pixel pilihanmu, lalu lanjutkan gaung gerakan ruang aman lewat Instagram, TikTok, dan Threads.
+        </p>
+      </div>
+      <div class="shrink-0">
+        <a href="#hub-medsos" data-sfx="click" class="pixel-btn pixel-btn-primary text-xs sm:text-sm px-4 py-3">
+          Ikuti 3 Media Sosial ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- Section A: Pledge Generator & Live Preview -->
+    <section aria-labelledby="pledge-title" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 pixel-box p-6 space-y-5 bg-[#FFFDF7]">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#2563EB]">BUAT KOMITMENMU</span>
+          <h2 id="pledge-title" class="font-arcade text-base sm:text-lg text-[#1E1B2E] mt-1">KARTU JANJI ANTI-BULLYING</h2>
+        </div>
+
+        <form id="pledge-form" class="space-y-4">
+          <div class="space-y-2">
+            <span class="font-pixel text-xs font-bold block">1. Pilih Avatar Pixel</span>
+            <div id="pledge-avatar-picker" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" role="radiogroup" aria-label="Pilih Avatar Pixel"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">2. Nama / Inisial *</span>
+              <input id="pledge-name" type="text" required maxlength="32" class="pixel-input" placeholder="Mis. Dimas R." />
+            </label>
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">3. Kelas / Komunitas</span>
+              <input id="pledge-group" type="text" maxlength="32" class="pixel-input" placeholder="Mis. XI TKJ 1 / Klub Basket" />
+            </label>
+          </div>
+
+          <div class="space-y-2">
+            <span class="font-pixel text-xs font-bold block">4. Pilih Kalimat Janji Cepat atau Tulis Sendiri</span>
+            <div id="pledge-presets" class="flex flex-wrap gap-2"></div>
+            <textarea id="pledge-text" required rows="3" maxlength="160" class="pixel-input mt-2" placeholder="Tulis komitmenmu untuk menjaga sekolah dan medsos bebas bullying..."></textarea>
+            <div class="flex justify-between text-xs text-[#57534E]">
+              <span>Tersimpan lokal di browser perangkat ini.</span>
+              <span id="pledge-char-count" class="font-pixel">0 / 160</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button type="submit" class="pixel-btn pixel-btn-primary text-xs sm:text-sm px-5 py-2.5">
+              [+] Pasang Janji di Dinding
+            </button>
+            <button id="pledge-copy-share" type="button" class="pixel-btn pixel-btn-light text-xs sm:text-sm px-4 py-2.5">
+              Salin Teks untuk Story Medsos
+            </button>
+          </div>
+          <p id="pledge-feedback" class="font-pixel text-xs text-[#059669] min-h-[1rem]" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- Live Card Preview -->
+      <aside class="lg:col-span-5 space-y-4" aria-label="Pratinjau Kartu Janji">
+        <div class="pixel-box-gold p-5 space-y-4">
+          <div class="flex items-center justify-between border-b-2 border-[#1E1B2E] pb-2">
+            <span class="font-pixel text-xs font-bold">PRATINJAU KARTU PERISAI</span>
+            <span class="font-arcade text-[10px] px-2 py-0.5 bg-[#1E1B2E] text-[#F59E0B]">UPSTANDER</span>
+          </div>
+          <div id="pledge-live-preview" class="pixel-box p-4 bg-[#FFFDF7] space-y-3"></div>
+          <p class="text-xs text-[#44403C]">
+            Kartu ini langsung muncul di <strong>Dinding Komitmen</strong> di bawah setelah kamu menekan tombol pasang janji.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Section B: Pledge Wall Grid -->
+    <section aria-labelledby="wall-title" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#059669]">SUARA PELAJAR</span>
+          <h2 id="wall-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">
+            DINDING KOMITMEN (<span id="pledge-total-count">0</span>)
+          </h2>
+        </div>
+        <button id="pledge-clear-local" type="button" data-sfx="click" class="pixel-btn pixel-btn-light text-xs px-3 py-1.5 self-start">
+          Hapus Janji Lokal Saya
+        </button>
+      </div>
+
+      <div id="pledge-wall" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Section C: Social Media Hub (IG / TikTok / Threads) -->
+    <section id="hub-medsos" aria-labelledby="social-hub-title" class="space-y-5 pt-4 border-t-4 border-[#1E1B2E]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#E11D48]">GABUNG GERAKAN DIGITAL</span>
+          <h2 id="social-hub-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">KANAL MEDIA SOSIAL PERISAI PIXEL</h2>
+        </div>
+        <p class="text-sm text-[#57534E]">Klik masing-masing kartu di bawah untuk menuju Instagram, TikTok, dan Threads.</p>
+      </div>
+
+      <div id="social-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

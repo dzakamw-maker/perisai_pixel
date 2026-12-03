@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perisai Pixel — Kampanye Anti-Bullying Interaktif Pelajar</title>
+  <meta name="description" content="Perisai Pixel adalah kampanye anti-bullying bergaya retro pixel RPG untuk pelajar Indonesia: kenali jenis bullying, latih aksi Upstander, dan bergabung di gerakan ruang aman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/pixel.css" />
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/pages.js"></script>
+</head>
+<body data-page="beranda">
+  <a href="#main-content" class="pixel-skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="sticky top-0 z-40">
+    <noscript>
+      <div class="bg-[#1E1B2E] text-[#FFF8E7] p-4 font-pixel text-xs flex flex-wrap gap-4 justify-between">
+        <span>PERISAI PIXEL</span>
+        <nav class="flex gap-3">
+          <a href="index.html" class="underline text-[#F59E0B]">Beranda</a>
+          <a href="edukasi.html" class="underline">Kenali Bullying</a>
+          <a href="aksi.html" class="underline">Aksi &amp; Bantuan</a>
+          <a href="komunitas.html" class="underline">Komunitas &amp; Medsos</a>
+        </nav>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content" class="pixel-container py-8 sm:py-12 space-y-14">
+    <!-- Hero Quest Hub (Asymmetric 2-Column) -->
+    <section aria-labelledby="hero-title" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-[#FEF3C7] border-2 border-[#1E1B2E] px-3 py-1.5 shadow-[3px_3px_0_0_#1E1B2E]">
+          <span class="w-2.5 h-2.5 bg-[#10B981] inline-block" aria-hidden="true"></span>
+          <span class="font-pixel text-xs font-bold text-[#1E1B2E]">STAGE 01 · KAMPANYE PELAJAR INDONESIA</span>
+        </div>
+
+        <h1 id="hero-title" class="font-arcade text-2xl sm:text-4xl text-[#1E1B2E] leading-snug">
+          JADI <span class="bg-[#2563EB] text-[#FFF8E7] px-2 py-1 inline-block border-2 border-[#1E1B2E]">PERISAI</span>, BUKAN PENONTON.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#44403C] max-w-2xl">
+          Bullying bukan bagian dari "candaan biasa". Ubah suasana kelas, kantin, dan kolom komentar media sosial menjadi ruang aman dimulai dari keberanian satu <strong>Upstander</strong>.
+        </p>
+
+        <!-- RPG Dialogue Box -->
+        <div class="pixel-rpg-dialog p-4 sm:p-5 space-y-4">
+          <div class="flex items-start gap-3 sm:gap-4">
+            <div id="hero-npc-sprite" class="bg-[#2E2947] border-2 border-[#FFF8E7] p-2 shrink-0 pixel-float"></div>
+            <div class="space-y-1.5 min-w-0 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span id="hero-speaker" class="font-pixel text-xs font-bold text-[#F59E0B] tracking-wider">KAPTEN PERISAI</span>
+                <span class="font-pixel text-[10px] text-[#CBD5E1]">DIALOG RPG</span>
+              </div>
+              <p class="text-sm sm:text-base text-[#FFF8E7] min-h-[4.5rem]" aria-live="polite">
+                <span id="hero-dialogue-text"></span><span class="pixel-cursor" aria-hidden="true"></span>
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 pt-2 border-t-2 border-[#3F3A5E]" role="group" aria-label="Pilihan Topik Dialog RPG">
+            <button type="button" data-dialogue="about" data-sfx="select" class="dialogue-btn font-pixel text-xs px-3 py-2 bg-[#2E2947] text-[#FFF8E7] border-2 border-[#FFF8E7] hover:bg-[#F59E0B] hover:text-[#1E1B2E] cursor-pointer">
+              [1] Apa itu Perisai Pixel?
+            </button>
+            <button type="button" data-dialogue="why" data-sfx="select" class="dialogue-btn font-pixel text-xs px-3 py-2 bg-[#2E2947] text-[#FFF8E7] border-2 border-[#FFF8E7] hover:bg-[#F59E0B] hover:text-[#1E1B2E] cursor-pointer">
+              [2] Kenapa harus peduli?
+            </button>
+            <button type="button" data-dialogue="start" data-sfx="select" class="dialogue-btn font-pixel text-xs px-3 py-2 bg-[#2E2947] text-[#FFF8E7] border-2 border-[#FFF8E7] hover:bg-[#F59E0B] hover:text-[#1E1B2E] cursor-pointer">
+              [3] Cara mulai beraksi?
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="edukasi.html" data-sfx="success" class="pixel-btn pixel-btn-primary text-sm sm:text-base px-5 py-3">
+            Mulai Quest: Kenali Bullying →
+          </a>
+          <a href="aksi.html" data-sfx="click" class="pixel-btn pixel-btn-blue text-sm sm:text-base px-5 py-3">
+            Latih Aksi &amp; Lapor
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Pixel Battle Preview -->
+      <aside class="lg:col-span-5 pixel-box p-5 space-y-5 bg-[#FFFDF7]" aria-label="Simulasi Mini Perisai Empati">
+        <div class="flex items-center justify-between border-b-4 border-[#1E1B2E] pb-3">
+          <span class="font-pixel text-xs font-bold text-[#1E1B2E]">ARENA EMPATI · PREVIEW</span>
+          <span id="hero-shield-badge" class="font-pixel text-xs px-2 py-0.5 bg-[#ECFDF5] text-[#065F46] border-2 border-[#1E1B2E]">SHIELD AKTIF</span>
+        </div>
+
+        <!-- Stage Graphics -->
+        <div class="bg-[#1E1B2E] border-4 border-[#1E1B2E] p-5 text-[#FFF8E7] space-y-4">
+          <div class="flex items-center justify-between text-xs font-pixel">
+            <span>EMPATHY SHIELD</span>
+            <span id="hero-hp-label" class="text-[#10B981]">80 / 100 HP</span>
+          </div>
+          <div class="pixel-bar-track bg-[#2E2947] border-[#FFF8E7]">
+            <div id="hero-hp-fill" class="pixel-bar-fill bg-[#10B981]" style="width: 80%;"></div>
+          </div>
+
+          <div class="grid grid-cols-3 items-center gap-2 py-4 border-y-2 border-dashed border-[#3F3A5E]">
+            <div class="flex flex-col items-center gap-1.5">
+              <div id="hero-arena-knight" class="pixel-float"></div>
+              <span class="font-pixel text-[10px] text-[#F59E0B]">UPSTANDER</span>
+            </div>
+            <div class="text-center space-y-1">
+              <span class="font-arcade text-xs text-[#F59E0B] block">VS</span>
+              <span id="hero-arena-status" class="font-pixel text-[11px] text-[#E2E8F0] block">Siap Membela!</span>
+            </div>
+            <div class="flex flex-col items-center gap-1.5">
+              <div id="hero-arena-monster" class="pixel-float"></div>
+              <span id="hero-arena-monster-name" class="font-pixel text-[10px] text-[#FB7185] text-center">CYBER TROLL</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 justify-between items-center">
+            <button id="hero-boost-btn" type="button" class="pixel-btn pixel-btn-emerald text-xs px-3 py-2 flex-1">
+              + Aktifkan Dukungan
+            </button>
+            <button id="hero-swap-btn" type="button" class="pixel-btn pixel-btn-light text-xs px-3 py-2">
+              Ganti Lawan
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5 text-center">
+          <div class="pixel-box-sm p-2.5 bg-[#FEF3C7]">
+            <span class="font-arcade text-base text-[#1E1B2E] block">4</span>
+            <span class="font-pixel text-[11px] text-[#44403C]">Jenis Bullying</span>
+          </div>
+          <div class="pixel-box-sm p-2.5 bg-[#EFF6FF]">
+            <span class="font-arcade text-base text-[#2563EB] block">4</span>
+            <span class="font-pixel text-[11px] text-[#44403C]">Skenario RPG</span>
+          </div>
+          <div class="pixel-box-sm p-2.5 bg-[#ECFDF5]">
+            <span class="font-arcade text-base text-[#059669] block">129</span>
+            <span class="font-pixel text-[11px] text-[#44403C]">SAPA KemenPPPA</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Quest Map 4 Pages -->
+    <section aria-labelledby="quest-map-title" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#2563EB]">PETA PETUALANGAN</span>
+          <h2 id="quest-map-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">4 BABAK KAMPANYE</h2>
+        </div>
+        <p class="text-sm text-[#57534E]">Jelajahi tiap halaman secara berurutan atau langsung menuju babak yang kamu butuhkan.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <a href="index.html" data-sfx="click" class="pixel-box p-4 space-y-2.5 bg-[#FEF3C7] no-underline text-[#1E1B2E] pixel-card-interactive block">
+          <div class="flex items-center justify-between">
+            <span class="font-arcade text-xs px-2 py-1 bg-[#1E1B2E] text-[#F59E0B]">01</span>
+            <span class="font-pixel text-[11px] font-bold text-[#1E1B2E]">AKTIF</span>
+          </div>
+          <h3 class="font-pixel text-base font-bold">Beranda Quest</h3>
+          <p class="text-sm text-[#44403C]">Pahami misi Perisai Pixel lewat dialog RPG dan bongkar mitos soal bullying.</p>
+        </a>
+
+        <a href="edukasi.html" data-sfx="click" class="pixel-box p-4 space-y-2.5 bg-[#FFFDF7] no-underline text-[#1E1B2E] pixel-card-interactive block">
+          <div class="flex items-center justify-between">
+            <span class="font-arcade text-xs px-2 py-1 bg-[#2563EB] text-[#FFF8E7]">02</span>
+            <span class="font-pixel text-[11px] text-[#2563EB]">BUKA →</span>
+          </div>
+          <h3 class="font-pixel text-base font-bold">Kenali Bullying</h3>
+          <p class="text-sm text-[#44403C]">Buka Monsterpedia 4 jenis perundungan (Fisik, Verbal, Sosial, Cyber) &amp; jurus counter-nya.</p>
+        </a>
+
+        <a href="aksi.html" data-sfx="click" class="pixel-box p-4 space-y-2.5 bg-[#FFFDF7] no-underline text-[#1E1B2E] pixel-card-interactive block">
+          <div class="flex items-center justify-between">
+            <span class="font-arcade text-xs px-2 py-1 bg-[#10B981] text-[#1E1B2E]">03</span>
+            <span class="font-pixel text-[11px] text-[#059669]">BUKA →</span>
+          </div>
+          <h3 class="font-pixel text-base font-bold">Aksi &amp; Bantuan</h3>
+          <p class="text-sm text-[#44403C]">Latih respon di kuis skenario RPG, susun draf laporan Guru BK, &amp; akses SAPA 129.</p>
+        </a>
+
+        <a href="komunitas.html" data-sfx="click" class="pixel-box p-4 space-y-2.5 bg-[#FFFDF7] no-underline text-[#1E1B2E] pixel-card-interactive block">
+          <div class="flex items-center justify-between">
+            <span class="font-arcade text-xs px-2 py-1 bg-[#E11D48] text-[#FFF8E7]">04</span>
+            <span class="font-pixel text-[11px] text-[#E11D48]">BUKA →</span>
+          </div>
+          <h3 class="font-pixel text-base font-bold">Komunitas &amp; Medsos</h3>
+          <p class="text-sm text-[#44403C]">Buat Kartu Janji Anti-Bullying di Pledge Wall &amp; terhubung ke IG, TikTok, dan Threads.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Fakta vs Mitos Interactive Cards -->
+    <section aria-labelledby="myth-title" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#E11D48]">CEK REALITA</span>
+          <h2 id="myth-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">MITOS VS FAKTA BULLYING</h2>
+        </div>
+        <p class="text-sm text-[#57534E]">Klik salah satu kartu di bawah untuk membuka fakta sebenarnya.</p>
+      </div>
+
+      <div id="myth-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5 items-start"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <noscript>
+      <div class="bg-[#1E1B2E] text-[#FFF8E7] p-6 font-pixel text-xs">
+        Ikuti kami: Instagram (@dzakaharja), TikTok (@ada_aja006), Threads (@dzakaharja)
+      </div>
+    </noscript>
+  </footer>
+</body>
+</html>

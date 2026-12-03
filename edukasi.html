@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenali Bullying (Monsterpedia) — Perisai Pixel</title>
+  <meta name="description" content="Kenali 4 jenis bullying (Fisik, Verbal, Sosial, dan Cyberbullying) lewat Monsterpedia interaktif Perisai Pixel lengkap dengan tanda bahaya dan cara menghadapinya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/pixel.css" />
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/pages.js"></script>
+</head>
+<body data-page="edukasi">
+  <a href="#main-content" class="pixel-skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="sticky top-0 z-40">
+    <noscript>
+      <div class="bg-[#1E1B2E] text-[#FFF8E7] p-4 font-pixel text-xs">
+        <a href="index.html">Beranda</a> | <a href="edukasi.html">Kenali Bullying</a> | <a href="aksi.html">Aksi &amp; Bantuan</a> | <a href="komunitas.html">Komunitas &amp; Medsos</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content" class="pixel-container py-8 sm:py-12 space-y-12">
+    <!-- Page Header -->
+    <section class="pixel-box-gold p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="space-y-2.5 max-w-2xl">
+        <span class="font-pixel text-xs font-bold px-2.5 py-1 bg-[#1E1B2E] text-[#F59E0B] inline-block">STAGE 02 · MONSTERPEDIA</span>
+        <h1 class="font-arcade text-xl sm:text-3xl text-[#1E1B2E]">KENALI 4 WUJUD BULLYING</h1>
+        <p class="text-sm sm:text-base text-[#44403C]">
+          Bullying tidak selalu berupa pukulan. Pilih kartu monster di bawah untuk melihat ciri serangan, tanda yang sering dialami korban, dan jurus counter yang aman.
+        </p>
+      </div>
+      <div class="shrink-0">
+        <a href="aksi.html" data-sfx="click" class="pixel-btn pixel-btn-blue text-xs sm:text-sm px-4 py-3">
+          Lanjut ke Kuis Aksi →
+        </a>
+      </div>
+    </section>
+
+    <!-- Monsterpedia Filter + Split Inspector -->
+    <section aria-labelledby="monsterpedia-title" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h2 id="monsterpedia-title" class="font-arcade text-base sm:text-lg text-[#1E1B2E]">PILIH MONSTER BULLYING</h2>
+        <div id="monster-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter Jenis Bullying">
+          <button type="button" data-filter="all" data-sfx="click" class="filter-btn pixel-btn pixel-btn-primary text-xs px-3 py-1.5">Semua</button>
+          <button type="button" data-filter="fisik" data-sfx="click" class="filter-btn pixel-btn pixel-btn-light text-xs px-3 py-1.5">Fisik</button>
+          <button type="button" data-filter="verbal" data-sfx="click" class="filter-btn pixel-btn pixel-btn-light text-xs px-3 py-1.5">Verbal</button>
+          <button type="button" data-filter="sosial" data-sfx="click" class="filter-btn pixel-btn pixel-btn-light text-xs px-3 py-1.5">Sosial</button>
+          <button type="button" data-filter="cyber" data-sfx="click" class="filter-btn pixel-btn pixel-btn-light text-xs px-3 py-1.5">Cyber</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Cards -->
+        <div id="monster-cards" class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4"></div>
+
+        <!-- Right Detail Inspector -->
+        <article id="monster-detail" class="lg:col-span-7 pixel-box p-6 space-y-5 bg-[#FFFDF7]" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- Peran di Sekitar Bullying -->
+    <section aria-labelledby="roles-title" class="space-y-5">
+      <div>
+        <span class="font-pixel text-xs font-bold text-[#2563EB]">DINAMIKA KELOMPOK</span>
+        <h2 id="roles-title" class="font-arcade text-base sm:text-lg text-[#1E1B2E] mt-1">4 PERAN DI SEKITAR BULLYING</h2>
+        <p class="text-sm text-[#57534E] mt-1">Klik tiap peran untuk memahami dampaknya dan bagaimana saksi bisa naik level menjadi Upstander.</p>
+      </div>
+
+      <div id="role-tabs" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      <div id="role-detail" class="pixel-rpg-dialog p-5 sm:p-6" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

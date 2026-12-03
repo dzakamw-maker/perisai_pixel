@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aksi &amp; Bantuan (Simulasi &amp; Pusat Lapor) — Perisai Pixel</title>
+  <meta name="description" content="Latih respon Upstander lewat kuis skenario RPG, ikuti panduan langkah aman, susun draf laporan untuk Guru BK, dan akses layanan resmi SAPA 129 KemenPPPA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/pixel.css" />
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/pages.js"></script>
+</head>
+<body data-page="aksi">
+  <a href="#main-content" class="pixel-skip-link">Lewati ke konten utama</a>
+
+  <header id="site-header" class="sticky top-0 z-40">
+    <noscript>
+      <div class="bg-[#1E1B2E] text-[#FFF8E7] p-4 font-pixel text-xs">
+        <a href="index.html">Beranda</a> | <a href="edukasi.html">Kenali Bullying</a> | <a href="aksi.html">Aksi &amp; Bantuan</a> | <a href="komunitas.html">Komunitas &amp; Medsos</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content" class="pixel-container py-8 sm:py-12 space-y-14">
+    <!-- Header Banner -->
+    <section class="pixel-box-emerald p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="space-y-2.5 max-w-2xl">
+        <span class="font-pixel text-xs font-bold px-2.5 py-1 bg-[#1E1B2E] text-[#10B981] inline-block">STAGE 03 · EQUIP SHIELD</span>
+        <h1 class="font-arcade text-xl sm:text-3xl text-[#1E1B2E]">CARA MELAWAN &amp; MELAPOR AMAN</h1>
+        <p class="text-sm sm:text-base text-[#44403C]">
+          Menghadapi bullying tidak berarti membalas dengan kekerasan. Latih keputusanmu di simulator RPG, pakai panduan langkah aman, atau siapkan draf laporan resmi.
+        </p>
+      </div>
+      <div class="shrink-0">
+        <a href="#pusat-bantuan" data-sfx="click" class="pixel-btn pixel-btn-primary text-xs sm:text-sm px-4 py-3">
+          Lihat Kontak SAPA 129 ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- Section A: RPG Scenario Quiz -->
+    <section aria-labelledby="quiz-title" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#2563EB]">MINI-GAME LATIHAN</span>
+          <h2 id="quiz-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">SIMULASI SKENARIO: PILIH AKSIMU!</h2>
+        </div>
+        <span class="font-pixel text-xs text-[#57534E]">4 Babak Kasus Nyata Sekolah &amp; Medsos</span>
+      </div>
+
+      <div id="quiz-arena" class="pixel-box-dark p-5 sm:p-7 space-y-5" aria-live="polite"></div>
+    </section>
+
+    <!-- Section B: Panduan Equip Shield -->
+    <section aria-labelledby="guide-title" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="font-pixel text-xs font-bold text-[#059669]">PANDUAN PRAKTIS</span>
+          <h2 id="guide-title" class="font-arcade text-lg sm:text-xl text-[#1E1B2E] mt-1">LANGKAH AMAN EQUIP SHIELD</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Pilih Peran Panduan">
+          <button type="button" role="tab" aria-selected="true" data-guide="korban" data-sfx="select" class="guide-tab pixel-btn pixel-btn-primary text-xs px-4 py-2">
+            Jika Kamu Mengalami
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-guide="upstander" data-sfx="select" class="guide-tab pixel-btn pixel-btn-light text-xs px-4 py-2">
+            Jika Melihat Teman (Upstander)
+          </button>
+        </div>
+      </div>
+
+      <div id="guide-content" class="pixel-box p-6 bg-[#FFFDF7] space-y-5"></div>
+    </section>
+
+    <!-- Section C: Generator Draf Laporan Aman + Saluran Resmi -->
+    <section id="pusat-bantuan" aria-labelledby="report-title" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Local Safe Report Draft Builder -->
+      <div class="lg:col-span-7 pixel-box p-6 space-y-5 bg-[#FFFDF7]">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b-4 border-[#1E1B2E] pb-3">
+          <div>
+            <span class="font-pixel text-xs font-bold text-[#2563EB]">ALAT BANTU MELAPOR</span>
+            <h2 id="report-title" class="font-arcade text-base sm:text-lg text-[#1E1B2E] mt-1">GENERATOR DRAF LAPORAN AMAN</h2>
+          </div>
+          <span class="font-pixel text-[11px] px-2.5 py-1 bg-[#ECFDF5] text-[#065F46] border-2 border-[#1E1B2E]">
+            100% LOKAL DI BROWSER
+          </span>
+        </div>
+
+        <p class="text-sm text-[#44403C]">
+          Bingung mulai cerita dari mana? Isi kolom di bawah untuk menyusun draf pesan rapi yang siap disalin ke <strong>Guru BK</strong>, <strong>Orang Tua</strong>, atau <strong>WhatsApp SAPA 129</strong>. Data tidak dikirim ke server mana pun.
+        </p>
+
+        <form id="report-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">Peran Pelapor</span>
+              <select id="rep-role" class="pixel-input">
+                <option value="Saya mengalami langsung">Saya mengalami langsung</option>
+                <option value="Saya melihat teman saya mengalami">Saya melihat teman mengalami (Upstander)</option>
+              </select>
+            </label>
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">Jenis Bullying</span>
+              <select id="rep-type" class="pixel-input">
+                <option value="Bullying Verbal (ejekan/ancaman)">Verbal (ejekan / ancaman)</option>
+                <option value="Cyberbullying (medsos/grup chat)">Cyberbullying (medsos / chat)</option>
+                <option value="Bullying Fisik (kekerasan/perusakan barang)">Fisik (kekerasan / barang)</option>
+                <option value="Bullying Sosial (pengucilan/rumor)">Sosial (pengucilan / rumor)</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">Tujuan Pesan</span>
+              <select id="rep-target" class="pixel-input">
+                <option value="Guru BK / Wali Kelas">Guru BK / Wali Kelas</option>
+                <option value="Ayah / Ibu / Wali">Orang Tua / Wali</option>
+                <option value="Tim Layanan SAPA 129">Tim Layanan SAPA 129</option>
+              </select>
+            </label>
+            <label class="block space-y-1.5">
+              <span class="font-pixel text-xs font-bold block">Waktu &amp; Lokasi / Platform</span>
+              <input id="rep-when" type="text" class="pixel-input" placeholder="Mis. Senin 10:15 di koridor / IG DM" maxlength="100" />
+            </label>
+          </div>
+
+          <label class="block space-y-1.5">
+            <span class="font-pixel text-xs font-bold block">Ringkasan Kejadian Singkat</span>
+            <textarea id="rep-story" rows="3" class="pixel-input" placeholder="Ceritakan singkat apa yang terjadi dan dampaknya..." maxlength="320"></textarea>
+          </label>
+
+          <label class="block space-y-1.5">
+            <span class="font-pixel text-xs font-bold block">Bukti yang Sudah Disimpan</span>
+            <input id="rep-evidence" type="text" class="pixel-input" placeholder="Mis. Screenshot chat, foto barang rusak, 2 saksi" maxlength="140" />
+          </label>
+        </form>
+
+        <div class="space-y-2 pt-2">
+          <div class="flex items-center justify-between">
+            <label for="rep-output" class="font-pixel text-xs font-bold text-[#1E1B2E]">HASIL DRAF SIAP KIRIM</label>
+            <span id="rep-copy-status" class="font-pixel text-xs text-[#059669]" aria-live="polite"></span>
+          </div>
+          <textarea id="rep-output" rows="7" readonly class="pixel-input bg-[#FEFCE8] text-sm font-medium"></textarea>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button id="rep-copy-btn" type="button" class="pixel-btn pixel-btn-primary text-xs sm:text-sm">
+              Salin Draf Laporan
+            </button>
+            <button id="rep-reset-btn" type="button" data-sfx="click" class="pixel-btn pixel-btn-light text-xs sm:text-sm">
+              Reset Isian
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Official Indonesian Helplines -->
+      <aside class="lg:col-span-5 space-y-5" aria-label="Saluran Bantuan Resmi">
+        <div class="pixel-box-crimson p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="font-pixel text-xs font-bold px-2 py-1 bg-[#E11D48] text-[#FFF8E7]">LAYANAN RESMI KEMENPPPA</span>
+            <span class="font-arcade text-sm text-[#E11D48]">129</span>
+          </div>
+          <h3 class="font-arcade text-base sm:text-lg text-[#1E1B2E]">SAPA 129 (Sahabat Perempuan &amp; Anak)</h3>
+          <p class="text-sm text-[#44403C]">
+            Layanan pengaduan resmi pemerintah untuk kekerasan dan perundungan anak. Meliputi pengaduan, penjangkauan, mediasi, serta pendampingan psikologis &amp; hukum. <strong>Gratis dan kerahasiaan pelapor dijaga.</strong>
+          </p>
+          <div class="space-y-2.5 pt-1">
+            <a href="tel:129" data-sfx="select" class="pixel-btn pixel-btn-blue w-full text-xs sm:text-sm">
+              [TEL] Hotline Bebas Pulsa: 129
+            </a>
+            <a href="https://wa.me/628111129129" target="_blank" rel="noopener noreferrer" data-sfx="select" class="pixel-btn pixel-btn-emerald w-full text-xs sm:text-sm">
+              [WA] WhatsApp 08111-129-129
+            </a>
+          </div>
+        </div>
+
+        <div class="pixel-box p-6 space-y-4 bg-[#FFFDF7]">
+          <h3 class="font-pixel text-base font-bold text-[#1E1B2E]">Jalur Bantuan Lingkungan Sekitar</h3>
+          <ul class="space-y-3 text-sm text-[#44403C] list-none p-0 m-0">
+            <li class="border-l-4 border-[#2563EB] pl-3">
+              <strong class="block text-[#1E1B2E]">Guru BK / Wali Kelas / Tim TPPK Sekolah</strong>
+              Setiap sekolah memiliki Tim Pencegahan dan Penanganan Kekerasan (TPPK) untuk menindaklanjuti laporan siswa secara aman.
+            </li>
+            <li class="border-l-4 border-[#F59E0B] pl-3">
+              <strong class="block text-[#1E1B2E]">Orang Tua, Wali, atau Anggota Keluarga Dewasa</strong>
+              Melibatkan orang dewasa terpercaya membantu memutus intimidasi di dunia nyata maupun digital.
+            </li>
+            <li class="border-l-4 border-[#E11D48] pl-3">
+              <strong class="block text-[#1E1B2E]">Kondisi Ancaman Fisik Mendesak: 112</strong>
+              Untuk situasi darurat yang membahayakan keselamatan jiwa, hubungi layanan darurat nasional <strong>112</strong> atau aparat terdekat.
+            </li>
+          </ul>
+        </div>
+
+        <div class="pixel-box-gold p-5 flex items-center justify-between gap-3">
+          <div>
+            <span class="font-pixel text-xs font-bold block text-[#1E1B2E]">SIAP BERKOMITMEN?</span>
+            <p class="text-xs text-[#44403C] mt-1">Tulis janji anti-bullying dan ikuti medsos Perisai Pixel di babak terakhir.</p>
+          </div>
+          <a href="komunitas.html" data-sfx="success" class="pixel-btn pixel-btn-dark text-xs shrink-0">
+            Babak 04 →
+          </a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>
